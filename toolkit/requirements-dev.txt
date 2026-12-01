@@ -7,7 +7,7 @@
 # on any commit, ever.
 --extra-index-url https://download.pytorch.org/whl/cpu
 
-torch==2.11.0
+torch==2.12.1+cpu
 safetensors==0.8.0
 numpy==2.3.4
 jinja2==3.1.6
